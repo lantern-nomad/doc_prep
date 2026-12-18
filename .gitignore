@@ -1,0 +1,8 @@
+# lantern-nomad/doc_prep
+.direnv/
+build/
+*.swp
+coverage/
+Thumbs.db
+*.tar.gz
+.env
